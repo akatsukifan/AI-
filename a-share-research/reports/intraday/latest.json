@@ -1,14 +1,130 @@
 {
-  "updated_at_china": "2026-12-03T07:19:52.376731+08:00",
+  "updated_at_china": "2026-12-03T08:18:14.039252+08:00",
   "target_trade_date": "2026-12-02",
   "calendar_source": "Sina trading calendar",
   "scope": "public minute prices only; no orders",
-  "status": "partial_or_failed",
-  "stocks": [],
-  "errors": {
-    "600183": "{\"Eastmoney\": \"东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。\", \"Sina\": \"AKShare Sina minute API unavailable\"}",
-    "601138": "{\"Eastmoney\": \"skipped after provider failure\", \"Sina\": \"AKShare Sina minute API unavailable\"}",
-    "002463": "{\"Eastmoney\": \"skipped after provider failure\", \"Sina\": \"AKShare Sina minute API unavailable\"}",
-    "688825": "{\"Eastmoney\": \"skipped after provider failure\", \"Sina\": \"AKShare Sina minute API unavailable\"}"
-  }
+  "status": "collected",
+  "stocks": [
+    {
+      "code": "600183",
+      "name": "生益科技",
+      "trade_date": "2026-12-02",
+      "source": "AKShare (Eastmoney)",
+      "price_adjustment": "none",
+      "bar_period": "1m",
+      "first": "2026-12-02 09:30:00",
+      "last": "2026-12-02 15:00:00",
+      "last_close": 77.85,
+      "bars": 241,
+      "morning": {
+        "bars": 121,
+        "first": "2026-12-02 09:30:00",
+        "last": "2026-12-02 11:30:00",
+        "low": 75.35,
+        "high": 77.9,
+        "last_close": 76.6
+      },
+      "afternoon": {
+        "bars": 120,
+        "first": "2026-12-02 13:01:00",
+        "last": "2026-12-02 15:00:00",
+        "low": 76.16,
+        "high": 80.26,
+        "last_close": 77.85
+      },
+      "warnings": {},
+      "file": "2026-12-02/600183.csv"
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "trade_date": "2026-12-02",
+      "source": "AKShare (Eastmoney)",
+      "price_adjustment": "none",
+      "bar_period": "1m",
+      "first": "2026-12-02 09:30:00",
+      "last": "2026-12-02 15:00:00",
+      "last_close": 44.46,
+      "bars": 241,
+      "morning": {
+        "bars": 121,
+        "first": "2026-12-02 09:30:00",
+        "last": "2026-12-02 11:30:00",
+        "low": 44.13,
+        "high": 45.25,
+        "last_close": 44.56
+      },
+      "afternoon": {
+        "bars": 120,
+        "first": "2026-12-02 13:01:00",
+        "last": "2026-12-02 15:00:00",
+        "low": 44.34,
+        "high": 45.2,
+        "last_close": 44.46
+      },
+      "warnings": {},
+      "file": "2026-12-02/601138.csv"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "trade_date": "2026-12-02",
+      "source": "AKShare (Eastmoney)",
+      "price_adjustment": "none",
+      "bar_period": "1m",
+      "first": "2026-12-02 09:30:00",
+      "last": "2026-12-02 15:00:00",
+      "last_close": 92.94,
+      "bars": 241,
+      "morning": {
+        "bars": 121,
+        "first": "2026-12-02 09:30:00",
+        "last": "2026-12-02 11:30:00",
+        "low": 91.33,
+        "high": 94.3,
+        "last_close": 92.55
+      },
+      "afternoon": {
+        "bars": 120,
+        "first": "2026-12-02 13:01:00",
+        "last": "2026-12-02 15:00:00",
+        "low": 91.88,
+        "high": 95.5,
+        "last_close": 92.94
+      },
+      "warnings": {},
+      "file": "2026-12-02/002463.csv"
+    },
+    {
+      "code": "688825",
+      "name": "长鑫科技",
+      "trade_date": "2026-12-02",
+      "source": "AKShare (Eastmoney)",
+      "price_adjustment": "none",
+      "bar_period": "1m",
+      "first": "2026-12-02 09:30:00",
+      "last": "2026-12-02 15:00:00",
+      "last_close": 39.45,
+      "bars": 241,
+      "morning": {
+        "bars": 121,
+        "first": "2026-12-02 09:30:00",
+        "last": "2026-12-02 11:30:00",
+        "low": 39.21,
+        "high": 40.58,
+        "last_close": 39.72
+      },
+      "afternoon": {
+        "bars": 120,
+        "first": "2026-12-02 13:01:00",
+        "last": "2026-12-02 15:00:00",
+        "low": 39.36,
+        "high": 40.17,
+        "last_close": 39.45
+      },
+      "warnings": {},
+      "file": "2026-12-02/688825.csv"
+    }
+  ],
+  "errors": {}
 }
