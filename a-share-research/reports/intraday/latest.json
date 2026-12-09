@@ -1,6 +1,6 @@
 {
-  "updated_at_china": "2026-12-09T03:25:27.068511+08:00",
-  "target_trade_date": "2026-12-08",
+  "updated_at_china": "2026-12-09T21:33:06.517943+08:00",
+  "target_trade_date": "2026-12-09",
   "calendar_source": "Sina trading calendar",
   "scope": "public minute prices only; no orders",
   "status": "partial_or_failed",
